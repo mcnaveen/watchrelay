@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_background">#F4F5F2</color>
+    <color name="ic_launcher_background">#191B18</color>
+    <color name="widget_text">#191B18</color>
+    <color name="widget_text_secondary">#5E625A</color>
+    <color name="widget_connected">#1B7F46</color>
+    <color name="widget_track_off">#E7E9E3</color>
+</resources>
