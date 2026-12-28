@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone, link, watch: the same figure as on the Home screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#ECEDE8"
+        android:strokeWidth="3"
+        android:pathData="M31,36 h10 a4,4 0 0 1 4,4 v28 a4,4 0 0 1 -4,4 h-10 a4,4 0 0 1 -4,-4 v-28 a4,4 0 0 1 4,-4 z" />
+    <path
+        android:strokeColor="#ECEDE8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M69,44 h6 a6,6 0 0 1 6,6 v8 a6,6 0 0 1 -6,6 h-6 a6,6 0 0 1 -6,-6 v-8 a6,6 0 0 1 6,-6 z M68,38 v6 M76,38 v6 M68,64 v6 M76,64 v6" />
+    <path
+        android:fillColor="#5CCB86"
+        android:pathData="M54,50.5 a3.5,3.5 0 1 1 0,7 a3.5,3.5 0 1 1 0,-7 z" />
+</vector>

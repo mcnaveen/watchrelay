@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build/
+*.apk
+*.aab
+*.jks
+*.keystore
+# Xcode / watchOS
+watchos/DerivedData/
+watchos/build/
+watchos/*.xcodeproj/xcuserdata/
+watchos/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+# Local notes
+/docs/RESEARCH.md
+/docs/BACKGROUND_RESEARCH.md

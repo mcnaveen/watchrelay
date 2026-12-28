@@ -1,0 +1,7 @@
+# OkHttp
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn javax.annotation.**
+
+# Kotlin coroutines
+-dontwarn kotlinx.coroutines.**
