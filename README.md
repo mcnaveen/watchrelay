@@ -114,3 +114,9 @@ swiftc "watchos/WatchRelay Watch App/Protocol.swift" watchos/Tests/main.swift -o
 ```
 
 After a change to `watchos/project.yml`, run `xcodegen generate` in `watchos/`.
+
+## License
+
+Copyright (C) 2026 [MC Naveen](https://github.com/mcnaveen). WatchRelay is licensed under the [GNU AGPL v3.0](LICENSE).
+
+The Schibsted Grotesk font has its own license, the [SIL Open Font License](docs/licenses/SchibstedGrotesk-OFL.txt).
